@@ -4,27 +4,27 @@
 class Cc370 < Formula
   desc "Host-native cross-toolchain for MVS 3.8j: C compiler, assembler, linker"
   homepage "https://github.com/mvslovers/cc370"
-  version "1.6.5"
+  version "1.6.6"
   license "GPL-2.0-or-later"
 
   on_macos do
     on_arm do
-      url "https://github.com/mvslovers/cc370/releases/download/v1.6.5/cc370-1.6.5-darwin-arm64.tar.gz"
-      sha256 "542089ca2ba3a8d31acd2c6c6c5b46a155886e3f62abb30bf27f3af8a9dd3d88"
+      url "https://github.com/mvslovers/cc370/releases/download/v1.6.6/cc370-1.6.6-darwin-arm64.tar.gz"
+      sha256 "43f9f5253465500647e9038fe1d206054f78b559ef90732346957c89ffb114ae"
     end
     on_intel do
-      url "https://github.com/mvslovers/cc370/releases/download/v1.6.5/cc370-1.6.5-darwin-amd64.tar.gz"
-      sha256 "2561175d3e0afd8b244074b31779738550e73183b89641bfb5bc9bf17d8a3534"
+      url "https://github.com/mvslovers/cc370/releases/download/v1.6.6/cc370-1.6.6-darwin-amd64.tar.gz"
+      sha256 "c6dca21357cb95180eced0cbb162c64c3a75f94daad57f10d08bc3846aab5c86"
     end
   end
   on_linux do
     on_arm do
-      url "https://github.com/mvslovers/cc370/releases/download/v1.6.5/cc370-1.6.5-linux-arm64.tar.gz"
-      sha256 "66ded7f1d4e56f5dcf491880fd72ce377b3acf7b1a9c9c920cc809d7bac0af8e"
+      url "https://github.com/mvslovers/cc370/releases/download/v1.6.6/cc370-1.6.6-linux-arm64.tar.gz"
+      sha256 "aeee6990a6e1c46551424ec59843596c5f0f2d3ffe4ad1373b08f30c233f58b5"
     end
     on_intel do
-      url "https://github.com/mvslovers/cc370/releases/download/v1.6.5/cc370-1.6.5-linux-amd64.tar.gz"
-      sha256 "e6d96bcc9ac7826e03a3781ed703f7fe0f8c62c5f035c6c559bdcf70465f4e46"
+      url "https://github.com/mvslovers/cc370/releases/download/v1.6.6/cc370-1.6.6-linux-amd64.tar.gz"
+      sha256 "ade70d3fbee64e2029e10340d8827003174d1a0221f5aadfdb40a0f9f72f9d3b"
     end
   end
 
@@ -52,7 +52,7 @@ class Cc370 < Formula
   test do
     # Host header paths in the environment would shadow libc370's headers.
     %w[CPATH C_INCLUDE_PATH CPLUS_INCLUDE_PATH OBJC_INCLUDE_PATH].each { |v| ENV.delete(v) }
-    assert_match "cc370 1.6.5 ", shell_output("#{bin}/cc370 --version")
+    assert_match "cc370 1.6.6 ", shell_output("#{bin}/cc370 --version")
     (testpath/"t.c").write <<~C
       #include <stdio.h>
       int main(int argc, char **argv) { printf("%lld\\n", argc * 1000000007LL / 3); return 0; }
