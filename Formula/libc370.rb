@@ -3,8 +3,8 @@
 class Libc370 < Formula
   desc "C library for MVS 3.8j: the cc370 target sysroot"
   homepage "https://github.com/mvslovers/libc370"
-  url "https://github.com/mvslovers/libc370/releases/download/v2.30.2/libc370-2.30.2-sysroot.tar.gz"
-  sha256 "88b6899f46fd325fa2e553b78e76a896d9a74b4ff026d225be93a0e7cb84ada9"
+  url "https://github.com/mvslovers/libc370/releases/download/v2.30.3/libc370-2.30.3-sysroot.tar.gz"
+  sha256 "b0c9932e56d1c54772015ae6b38277f5adf29e652087461a524cf56cd337ba8c"
   license "BSD-2-Clause"
 
   # SYS1.MACLIB and SYS1.AMODGEN, which libc370's own macros call (#490);
